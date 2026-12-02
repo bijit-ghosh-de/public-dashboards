@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-11-01 18:46",
+ "generated_at_utc": "2026-12-02 12:17",
  "universe_count": 503,
  "tested_tickers": 499,
- "last_bar": "2026-10-30",
+ "last_bar": "2026-12-01",
  "history_years": 5,
  "rules": {
   "target_pct": 20.0,
@@ -21,100 +21,100 @@
    "name": "Breakout (55-day high on volume)",
    "verdict": "NO_EDGE",
    "verdict_reasons": [
-    "beats the random-entry baseline (+1.35%) by only -0.14 points (need 0.5)"
+    "beats the random-entry baseline (+1.80%) by only -0.71 points (need 0.5)"
    ],
    "main": {
-    "trades": 4006,
-    "hit_rate_pct": 16.7,
-    "stop_rate_pct": 60.3,
-    "time_stop_rate_pct": 23.0,
-    "expectancy_pct": 1.21,
-    "avg_win_pct": 13.66,
-    "avg_loss_pct": -6.18,
+    "trades": 4078,
+    "hit_rate_pct": 16.5,
+    "stop_rate_pct": 60.9,
+    "time_stop_rate_pct": 22.6,
+    "expectancy_pct": 1.09,
+    "avg_win_pct": 13.7,
+    "avg_loss_pct": -6.19,
     "median_days_to_target": 27.0,
-    "avg_stop_distance_pct": 6.0,
-    "worst_losing_streak": 36,
+    "avg_stop_distance_pct": 6.1,
+    "worst_losing_streak": 89,
     "yearly": {
      "2022": {
-      "trades": 267,
-      "expectancy_pct": -0.42
+      "trades": 232,
+      "expectancy_pct": 0.3
      },
      "2023": {
-      "trades": 996,
-      "expectancy_pct": 1.78
+      "trades": 997,
+      "expectancy_pct": 1.75
      },
      "2024": {
-      "trades": 1095,
-      "expectancy_pct": 2.01
+      "trades": 1093,
+      "expectancy_pct": 2.02
      },
      "2025": {
-      "trades": 901,
-      "expectancy_pct": 1.14
+      "trades": 900,
+      "expectancy_pct": 1.15
      },
      "2026": {
-      "trades": 747,
-      "expectancy_pct": -0.07
+      "trades": 856,
+      "expectancy_pct": -0.69
      }
     }
    },
    "baseline": {
-    "trades": 3321,
-    "hit_rate_pct": 19.2,
-    "stop_rate_pct": 60.9,
-    "time_stop_rate_pct": 20.0,
-    "expectancy_pct": 1.35,
-    "avg_win_pct": 14.89,
-    "avg_loss_pct": -6.41,
-    "median_days_to_target": 29.0,
-    "avg_stop_distance_pct": 6.2,
-    "worst_losing_streak": 35,
+    "trades": 3334,
+    "hit_rate_pct": 20.4,
+    "stop_rate_pct": 59.0,
+    "time_stop_rate_pct": 20.6,
+    "expectancy_pct": 1.8,
+    "avg_win_pct": 14.68,
+    "avg_loss_pct": -6.45,
+    "median_days_to_target": 27.0,
+    "avg_stop_distance_pct": 6.3,
+    "worst_losing_streak": 28,
     "yearly": {
      "2022": {
-      "trades": 302,
-      "expectancy_pct": 1.28
+      "trades": 248,
+      "expectancy_pct": 2.68
      },
      "2023": {
-      "trades": 796,
-      "expectancy_pct": 1.54
+      "trades": 784,
+      "expectancy_pct": 2.14
      },
      "2024": {
-      "trades": 779,
-      "expectancy_pct": 2.29
+      "trades": 771,
+      "expectancy_pct": 2.59
      },
      "2025": {
-      "trades": 810,
-      "expectancy_pct": 1.4
+      "trades": 831,
+      "expectancy_pct": 2.28
      },
      "2026": {
-      "trades": 634,
-      "expectancy_pct": -0.07
+      "trades": 700,
+      "expectancy_pct": -0.32
      }
     }
    },
    "sensitivity": [
     {
      "variant": "stop 1.5x ATR",
-     "trades": 4081,
-     "hit_rate_pct": 15.5,
-     "expectancy_pct": 1.05
+     "trades": 4155,
+     "hit_rate_pct": 15.4,
+     "expectancy_pct": 0.95
     },
     {
      "variant": "stop 3x ATR",
-     "trades": 3829,
-     "hit_rate_pct": 18.9,
-     "expectancy_pct": 1.62
+     "trades": 3868,
+     "hit_rate_pct": 18.8,
+     "expectancy_pct": 1.55
     },
     {
      "variant": "time stop 40",
-     "trades": 4162,
-     "hit_rate_pct": 11.6,
-     "expectancy_pct": 0.86
+     "trades": 4234,
+     "hit_rate_pct": 11.5,
+     "expectancy_pct": 0.76
     },
     {
      "variant": "time stop 90",
-     "trades": 3840,
-     "hit_rate_pct": 22.1,
-     "expectancy_pct": 1.23
+     "trades": 3918,
+     "hit_rate_pct": 21.8,
+     "expectancy_pct": 1.13
     }
    ]
   },
@@ -122,100 +122,100 @@
    "name": "Pullback bounce in an uptrend",
    "verdict": "NO_EDGE",
    "verdict_reasons": [
-    "beats the random-entry baseline (+1.71%) by only -0.63 points (need 0.5)"
+    "beats the random-entry baseline (+1.91%) by only -0.77 points (need 0.5)"
    ],
    "main": {
-    "trades": 4548,
-    "hit_rate_pct": 21.3,
-    "stop_rate_pct": 62.1,
+    "trades": 4572,
+    "hit_rate_pct": 21.6,
+    "stop_rate_pct": 61.8,
     "time_stop_rate_pct": 16.6,
-    "expectancy_pct": 1.08,
-    "avg_win_pct": 15.58,
-    "avg_loss_pct": -7.01,
+    "expectancy_pct": 1.14,
+    "avg_win_pct": 15.64,
+    "avg_loss_pct": -7.06,
     "median_days_to_target": 26.0,
-    "avg_stop_distance_pct": 6.8,
-    "worst_losing_streak": 89,
+    "avg_stop_distance_pct": 6.9,
+    "worst_losing_streak": 91,
     "yearly": {
      "2022": {
-      "trades": 351,
-      "expectancy_pct": 0.25
+      "trades": 259,
+      "expectancy_pct": 2.03
      },
      "2023": {
-      "trades": 903,
-      "expectancy_pct": 1.02
+      "trades": 905,
+      "expectancy_pct": 1.03
      },
      "2024": {
-      "trades": 1148,
-      "expectancy_pct": 2.41
+      "trades": 1151,
+      "expectancy_pct": 2.39
      },
      "2025": {
-      "trades": 1035,
-      "expectancy_pct": 0.74
+      "trades": 1037,
+      "expectancy_pct": 0.75
      },
      "2026": {
-      "trades": 1111,
-      "expectancy_pct": 0.33
+      "trades": 1220,
+      "expectancy_pct": 0.18
      }
     }
    },
    "baseline": {
-    "trades": 3615,
-    "hit_rate_pct": 22.8,
-    "stop_rate_pct": 60.3,
-    "time_stop_rate_pct": 16.8,
-    "expectancy_pct": 1.71,
-    "avg_win_pct": 15.74,
-    "avg_loss_pct": -6.69,
+    "trades": 3590,
+    "hit_rate_pct": 23.0,
+    "stop_rate_pct": 59.7,
+    "time_stop_rate_pct": 17.3,
+    "expectancy_pct": 1.91,
+    "avg_win_pct": 15.5,
+    "avg_loss_pct": -6.61,
     "median_days_to_target": 27.0,
     "avg_stop_distance_pct": 6.5,
-    "worst_losing_streak": 54,
+    "worst_losing_streak": 43,
     "yearly": {
      "2022": {
-      "trades": 313,
-      "expectancy_pct": 0.89
+      "trades": 248,
+      "expectancy_pct": 3.58
      },
      "2023": {
-      "trades": 887,
-      "expectancy_pct": 2.21
+      "trades": 850,
+      "expectancy_pct": 2.16
      },
      "2024": {
-      "trades": 844,
-      "expectancy_pct": 2.56
+      "trades": 857,
+      "expectancy_pct": 2.37
      },
      "2025": {
-      "trades": 903,
-      "expectancy_pct": 1.84
+      "trades": 908,
+      "expectancy_pct": 2.18
      },
      "2026": {
-      "trades": 668,
-      "expectancy_pct": 0.2
+      "trades": 727,
+      "expectancy_pct": 0.18
      }
     }
    },
    "sensitivity": [
     {
      "variant": "stop 1.5x ATR",
-     "trades": 4960,
-     "hit_rate_pct": 19.5,
-     "expectancy_pct": 0.87
+     "trades": 4981,
+     "hit_rate_pct": 19.8,
+     "expectancy_pct": 0.94
     },
     {
      "variant": "stop 3x ATR",
-     "trades": 3979,
-     "hit_rate_pct": 23.6,
-     "expectancy_pct": 1.51
+     "trades": 3996,
+     "hit_rate_pct": 24.0,
+     "expectancy_pct": 1.59
     },
     {
      "variant": "time stop 40",
-     "trades": 4889,
-     "hit_rate_pct": 15.5,
-     "expectancy_pct": 0.88
+     "trades": 4921,
+     "hit_rate_pct": 15.8,
+     "expectancy_pct": 0.96
     },
     {
      "variant": "time stop 90",
-     "trades": 4358,
-     "hit_rate_pct": 26.0,
-     "expectancy_pct": 1.14
+     "trades": 4380,
+     "hit_rate_pct": 26.6,
+     "expectancy_pct": 1.27
     }
    ]
   }
