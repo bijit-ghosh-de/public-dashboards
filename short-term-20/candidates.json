@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-02 11:15",
- "bar_date_latest": "2026-12-01",
+ "generated_at_utc": "2026-12-03 15:17",
+ "bar_date_latest": "2026-12-02",
  "candidate_count": 0,
  "by_setup": {
   "A": 0,
@@ -10,25 +10,25 @@
   "A": {
    "verdict": "NO_EDGE",
    "reasons": [
-    "beats the random-entry baseline (+1.35%) by only -0.14 points (need 0.5)"
+    "beats the random-entry baseline (+1.80%) by only -0.71 points (need 0.5)"
    ]
   },
   "B": {
    "verdict": "NO_EDGE",
    "reasons": [
-    "beats the random-entry baseline (+1.71%) by only -0.63 points (need 0.5)"
+    "beats the random-entry baseline (+1.91%) by only -0.77 points (need 0.5)"
    ]
   }
  },
  "hidden_by_gate": {
-  "B": 18,
-  "A": 5
+  "A": 2,
+  "B": 12
  },
  "scan": {
-  "stale": 0,
-  "no_data": 3,
+  "stale": 1,
+  "no_data": 4,
   "scanned": 503,
-  "last_bar": "2026-12-01"
+  "last_bar": "2026-12-02"
  },
  "rows": [],
  "note": "A screen, not a recommendation. Levels are from the signal-day close; recompute from your fill."
