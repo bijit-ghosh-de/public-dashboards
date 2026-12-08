@@ -1,39 +1,68 @@
 ticker,start_date,end_date,num_days,range_low,range_high,pct_move,reentry_date,exit_date,days_to_sell_zone,trade_status,current_price,pct_above_low,status,fundamentally_qualified,fundamental_tier,failed_filters,insider_bonus
-AMD,2026-11-06,2026-11-12,5,433.3,594.0,37.09,2026-11-20,,,still_holding,490.43,13.18,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%",False
-APP,2026-11-03,2026-11-09,5,231.1,412.9,78.67,,,,never_reentered,400.83,73.44,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,Debt/Equity,False
-AXON,2026-11-24,2026-11-27,3,299.89,371.63,23.92,,,,never_reentered,360.56,20.23,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%",False
-BE,2026-10-26,2026-10-29,4,192.15,231.66,20.56,2026-11-04,,,still_holding,227.18,18.23,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
-BE,2026-11-09,2026-11-12,4,180.5,217.85,20.69,2026-11-16,,,still_holding,227.18,25.86,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
-CEG,2026-10-05,2026-10-07,3,257.7,309.8,20.22,2026-10-22,,,still_holding,263.5,2.25,IN_BUY_ZONE,False,OTHER,ROCE > 15%; Debt/Equity,False
-CHTR,2026-11-04,2026-11-11,6,110.58,136.41,23.36,,,,never_reentered,150.97,36.53,ALREADY_RAN_PAST_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; PEG <= 2; Debt/Equity,False
-CHTR,2026-11-23,2026-11-27,4,124.85,156.56,25.4,,,,never_reentered,150.97,20.92,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; PEG <= 2; Debt/Equity,False
-CIEN,2026-11-09,2026-11-12,4,252.0,305.29,21.15,2026-11-17,,,still_holding,293.4,16.43,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
-CMG,2026-10-28,2026-11-05,7,28.07,35.47,26.36,,,,never_reentered,38.6,37.51,ALREADY_RAN_PAST_HIGH,False,OTHER,Debt/Equity; Operating margin > 15%,False
-COHR,2026-11-06,2026-11-09,2,179.04,229.48,28.17,2026-11-25,,,still_holding,270.04,50.83,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
-COHR,2026-11-25,2026-11-27,2,174.96,224.19,28.14,,,,never_reentered,270.04,54.34,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
-CSGP,2026-11-20,2026-11-27,5,28.64,35.0,22.21,,,,never_reentered,32.56,13.69,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
-CVNA,2026-10-27,2026-11-02,5,56.57,73.2,29.4,,,,never_reentered,71.04,25.58,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
-FDXF,2026-10-29,2026-11-03,4,106.36,135.43,27.33,,,,never_reentered,133.05,25.09,BETWEEN_LOW_AND_HIGH,False,OTHER,Debt/Equity; Operating margin > 15%,False
-FISV,2026-10-28,2026-11-09,9,47.0,64.06,36.3,,,,never_reentered,55.14,17.32,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%",
-FLEX,2026-10-27,2026-10-29,3,77.75,95.22,22.47,2026-11-04,,,still_holding,80.14,3.07,IN_BUY_ZONE,False,OTHER,ROCE > 15%; Debt/Equity; Operating margin > 15%,False
-GEN,2026-10-27,2026-11-04,7,23.88,31.2,30.65,,,,never_reentered,31.32,31.16,ALREADY_RAN_PAST_HIGH,False,NEAR_MISS,Debt/Equity,False
-GPN,2026-10-28,2026-11-02,4,80.85,101.32,25.32,,,,never_reentered,95.59,18.23,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity",False
-IP,2026-11-24,2026-11-27,3,28.42,34.31,20.72,,,,never_reentered,32.17,13.19,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%,False
-LITE,2026-10-26,2026-10-28,3,756.0,921.0,21.83,2026-11-02,,,still_holding,612.64,-18.96,BROKE_RUN_LOW,False,OTHER,ROCE > 15%; ROE > 15%,False
-LITE,2026-11-09,2026-11-12,4,545.01,678.67,24.52,2026-11-16,,,still_holding,612.64,12.41,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%,False
-MGM,2026-10-29,2026-11-04,5,26.71,32.96,23.4,,,,never_reentered,33.46,25.27,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
-MOS,2026-11-04,2026-11-11,6,18.44,23.73,28.69,,,,never_reentered,21.88,18.66,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%,False
-MRNA,2026-10-07,2026-10-09,3,182.5,225.0,23.29,2026-10-22,2026-10-22,0.0,completed,245.96,34.77,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%",False
-MRNA,2026-10-23,2026-10-30,6,179.53,227.81,26.89,,,,never_reentered,245.96,37.0,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%",False
-MRVL,2026-11-09,2026-11-12,4,142.25,174.53,22.69,2026-11-17,,,still_holding,161.45,13.5,BETWEEN_LOW_AND_HIGH,True,QUALIFIED,,False
-MRVL,2026-11-25,2026-11-27,2,117.8,141.82,20.39,,,,never_reentered,161.45,37.05,ALREADY_RAN_PAST_HIGH,True,QUALIFIED,,False
-NCLH,2026-10-22,2026-10-29,6,14.54,18.47,27.03,,,,never_reentered,19.14,31.64,ALREADY_RAN_PAST_HIGH,False,OTHER,ROCE > 15%; Debt/Equity; Operating margin > 15%,False
-OKTA,2026-11-18,2026-11-19,2,174.52,214.89,23.13,,,,never_reentered,232.17,33.03,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
-PNR,2026-10-27,2026-11-02,5,58.36,70.87,21.44,,,,never_reentered,70.79,21.3,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,ROCE > 15%,False
-PWR,2026-10-23,2026-10-30,6,527.07,650.99,23.51,2026-11-05,,,still_holding,680.28,29.07,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
-SKYD,2026-10-20,2026-10-22,3,6.87,8.46,23.14,2026-11-17,,,still_holding,6.38,-7.13,IN_BUY_ZONE,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; PEG <= 2; Debt/Equity; Operating margin > 15%",False
-STX,2026-11-09,2026-11-12,4,466.16,568.89,22.04,2026-11-20,,,still_holding,581.69,24.78,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); Debt/Equity",False
-SYK,2026-10-28,2026-11-04,6,282.18,342.65,21.43,,,,never_reentered,313.65,11.15,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; Debt/Equity,False
-TER,2026-11-09,2026-11-12,4,222.47,273.22,22.81,2026-11-20,,,still_holding,254.92,14.59,BETWEEN_LOW_AND_HIGH,True,QUALIFIED,,False
-TWLO,2026-10-30,2026-11-04,4,180.0,217.09,20.61,2026-11-19,,,still_holding,192.28,6.82,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
-TYL,2026-10-29,2026-11-06,7,348.52,437.34,25.48,,,,never_reentered,418.0,19.94,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity",False
+ADI,2026-11-25,2026-12-01,4,300.25,370.3,23.33,,,,never_reentered,339.26,12.99,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%,False
+AMD,2026-11-06,2026-11-12,5,433.3,594.0,37.09,2026-11-20,,,still_holding,428.69,-1.06,IN_BUY_ZONE,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%",False
+ANET,2026-11-25,2026-12-02,5,154.51,199.61,29.19,,,,never_reentered,191.2,23.75,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,"P/E vs industry (forward, max 25% above median)",False
+APP,2026-11-03,2026-11-09,5,231.1,412.9,78.67,,,,never_reentered,389.04,68.34,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,Debt/Equity,False
+APP,2026-11-24,2026-12-01,5,355.01,438.21,23.44,,,,never_reentered,389.04,9.59,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,Debt/Equity,False
+AVGO,2026-11-25,2026-12-03,6,278.0,346.06,24.48,,,,never_reentered,310.22,11.59,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,Debt/Equity,False
+AXON,2026-11-24,2026-11-30,4,299.89,371.63,23.92,,,,never_reentered,380.47,26.87,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%",False
+BE,2026-10-26,2026-10-29,4,192.15,231.66,20.56,2026-11-04,2026-12-01,18.0,completed,195.27,1.62,IN_BUY_ZONE,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+BE,2026-11-09,2026-11-12,4,180.5,217.85,20.69,2026-11-16,2026-12-01,10.0,completed,195.27,8.18,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+BE,2026-11-25,2026-12-02,5,136.88,232.25,69.67,,,,never_reentered,195.27,42.66,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+BIIB,2026-12-02,2026-12-03,2,255.55,309.22,21.0,,,,never_reentered,294.99,15.43,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; PEG <= 2",False
+CHTR,2026-11-04,2026-11-11,6,110.58,136.41,23.36,,,,never_reentered,160.02,44.71,ALREADY_RAN_PAST_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; PEG <= 2; Debt/Equity,False
+CHTR,2026-11-23,2026-11-30,5,124.85,156.56,25.4,,,,never_reentered,160.02,28.17,ALREADY_RAN_PAST_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; PEG <= 2; Debt/Equity,False
+CIEN,2026-11-09,2026-11-12,4,252.0,305.29,21.15,2026-11-17,,,still_holding,270.39,7.3,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+CIEN,2026-11-25,2026-12-02,5,216.87,299.72,38.2,,,,never_reentered,270.39,24.68,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+CMG,2026-10-28,2026-11-05,7,28.07,35.47,26.36,,,,never_reentered,38.46,37.01,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); Debt/Equity; Operating margin > 15%",False
+COHR,2026-11-06,2026-11-09,2,179.04,229.48,28.17,2026-11-25,2026-11-30,2.0,completed,238.95,33.46,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+COHR,2026-11-25,2026-12-03,6,174.96,276.75,58.18,,,,never_reentered,238.95,36.57,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+CRWD,2026-11-24,2026-12-03,7,194.7,278.37,42.97,,,,never_reentered,245.47,26.08,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; PEG <= 2; Operating margin > 15%",False
+CSCO,2026-11-25,2026-12-04,7,91.03,111.72,22.73,,,,never_reentered,110.64,21.54,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,Debt/Equity,False
+CSGP,2026-11-20,2026-11-27,5,28.64,35.0,22.21,,,,never_reentered,33.24,16.06,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+CVNA,2026-10-27,2026-11-02,5,56.57,73.2,29.4,,,,never_reentered,74.48,31.66,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+DELL,2026-11-25,2026-12-03,6,265.0,387.49,46.22,,,,never_reentered,334.14,26.09,BETWEEN_LOW_AND_HIGH,False,OTHER,Debt/Equity; Operating margin > 15%,False
+ECHO,2026-11-25,2026-12-02,5,79.6,95.69,20.21,,,,never_reentered,92.55,16.27,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; Debt/Equity; Operating margin > 15%,False
+FDXF,2026-10-29,2026-11-03,4,106.36,135.43,27.33,,,,never_reentered,123.94,16.53,BETWEEN_LOW_AND_HIGH,False,OTHER,Debt/Equity; Operating margin > 15%,False
+FFIV,2026-11-25,2026-12-04,7,304.43,399.48,31.22,,,,never_reentered,395.88,30.04,BETWEEN_LOW_AND_HIGH,True,QUALIFIED,,False
+FISV,2026-10-28,2026-11-09,9,47.0,64.06,36.3,,,,never_reentered,54.71,16.4,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%",
+FLEX,2026-10-27,2026-10-29,3,77.75,95.22,22.47,2026-11-04,,,still_holding,69.55,-10.55,IN_BUY_ZONE,False,OTHER,ROCE > 15%; Debt/Equity; Operating margin > 15%,False
+FTNT,2026-11-23,2026-12-04,9,127.58,179.28,40.52,,,,never_reentered,168.39,31.99,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,"P/E vs industry (forward, max 25% above median)",False
+GEN,2026-10-27,2026-11-04,7,23.88,31.2,30.65,,,,never_reentered,31.55,32.12,ALREADY_RAN_PAST_HIGH,False,NEAR_MISS,Debt/Equity,False
+GEV,2026-11-25,2026-12-03,6,671.79,869.93,29.49,,,,never_reentered,731.42,8.88,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Operating margin > 15%",False
+GLW,2026-11-25,2026-12-03,6,92.78,122.2,31.71,,,,never_reentered,107.1,15.43,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity",False
+GPN,2026-10-28,2026-11-02,4,80.85,101.32,25.32,,,,never_reentered,93.75,15.96,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity",False
+HPE,2026-11-25,2026-12-04,7,37.04,48.73,31.56,,,,never_reentered,43.97,18.71,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; Debt/Equity; Operating margin > 15%,False
+INTC,2026-11-25,2026-12-01,4,49.16,63.09,28.34,,,,never_reentered,55.64,13.18,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+IP,2026-11-24,2026-11-27,3,28.42,34.31,20.72,,,,never_reentered,32.05,12.77,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%,False
+KLAC,2026-11-25,2026-12-01,4,122.39,153.87,25.72,,,,never_reentered,140.18,14.54,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,Debt/Equity,False
+LITE,2026-10-26,2026-10-28,3,756.0,921.0,21.83,2026-11-02,,,still_holding,552.29,-26.95,BROKE_RUN_LOW,False,OTHER,ROCE > 15%; ROE > 15%,False
+LITE,2026-11-09,2026-11-12,4,545.01,678.67,24.52,2026-11-16,,,still_holding,552.29,1.34,IN_BUY_ZONE,False,OTHER,ROCE > 15%; ROE > 15%,False
+MGM,2026-10-29,2026-11-04,5,26.71,32.96,23.4,,,,never_reentered,32.85,22.99,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+MOS,2026-11-04,2026-11-11,6,18.44,23.73,28.69,,,,never_reentered,20.81,12.85,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%,False
+MPWR,2026-11-25,2026-12-01,4,1096.23,1438.03,31.18,,,,never_reentered,1307.28,19.25,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,"P/E vs industry (forward, max 25% above median)",False
+MRNA,2026-10-23,2026-10-30,6,179.53,227.81,26.89,,,,never_reentered,258.39,43.93,ALREADY_RAN_PAST_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity; Operating margin > 15%",False
+MRVL,2026-11-09,2026-11-12,4,142.25,174.53,22.69,2026-11-17,,,still_holding,146.71,3.14,IN_BUY_ZONE,False,OTHER,"P/E vs industry (forward, max 25% above median); ROE > 15%",False
+MRVL,2026-11-25,2026-12-03,6,117.8,165.76,40.71,,,,never_reentered,146.71,24.54,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROE > 15%",False
+MU,2026-11-25,2026-12-04,7,548.13,774.8,41.35,,,,never_reentered,678.12,23.72,BETWEEN_LOW_AND_HIGH,True,QUALIFIED,,False
+NCLH,2026-10-22,2026-10-29,6,14.54,18.47,27.03,,,,never_reentered,18.24,25.45,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; Debt/Equity; Operating margin > 15%,False
+OKTA,2026-11-18,2026-11-19,2,174.52,214.89,23.13,,,,never_reentered,208.74,19.61,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+OKTA,2026-11-25,2026-11-30,3,184.57,223.49,21.09,,,,never_reentered,208.74,13.1,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+OKTA,2026-12-02,2026-12-03,2,190.0,244.99,28.94,,,,never_reentered,208.74,9.86,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+ON,2026-11-25,2026-12-01,4,57.49,72.78,26.6,,,,never_reentered,63.94,11.22,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; ROE > 15%; Debt/Equity,False
+P,2026-11-25,2026-12-03,6,84.96,120.58,41.93,,,,never_reentered,108.2,27.35,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Operating margin > 15%",False
+PANW,2026-11-24,2026-12-04,8,337.23,474.29,40.64,,,,never_reentered,455.14,34.96,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+PNR,2026-10-27,2026-11-02,5,58.36,70.87,21.44,,,,never_reentered,70.13,20.17,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,ROCE > 15%,False
+PWR,2026-10-23,2026-10-30,6,527.07,650.99,23.51,2026-11-05,2026-12-01,17.0,completed,622.69,18.14,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; Debt/Equity; Operating margin > 15%",False
+SKYD,2026-10-20,2026-10-22,3,6.87,8.46,23.14,2026-11-17,,,still_holding,6.44,-6.26,IN_BUY_ZONE,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; PEG <= 2; Debt/Equity; Operating margin > 15%",False
+SNDK,2026-11-25,2026-11-27,2,67.02,85.44,27.48,,,,never_reentered,90.83,35.53,ALREADY_RAN_PAST_HIGH,True,QUALIFIED,,False
+SNDK,2026-12-01,2026-12-04,4,85.26,106.48,24.88,,,,never_reentered,90.83,6.53,BETWEEN_LOW_AND_HIGH,True,QUALIFIED,,False
+STX,2026-11-09,2026-11-12,4,466.16,568.89,22.04,2026-11-20,2026-12-01,6.0,completed,509.63,9.33,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); Debt/Equity",False
+STX,2026-11-25,2026-12-03,6,432.04,614.0,42.12,,,,never_reentered,509.63,17.96,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); Debt/Equity",False
+SYK,2026-10-28,2026-11-04,6,282.18,342.65,21.43,,,,never_reentered,313.87,11.23,BETWEEN_LOW_AND_HIGH,False,OTHER,ROCE > 15%; Debt/Equity,False
+TER,2026-11-09,2026-11-12,4,222.47,273.22,22.81,2026-11-20,,,still_holding,221.81,-0.3,IN_BUY_ZONE,True,QUALIFIED,,False
+TER,2026-11-25,2026-12-01,4,190.91,250.32,31.12,,,,never_reentered,221.81,16.19,BETWEEN_LOW_AND_HIGH,True,QUALIFIED,,False
+TWLO,2026-10-30,2026-11-04,4,180.0,217.09,20.61,2026-11-19,,,still_holding,182.08,1.16,IN_BUY_ZONE,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Operating margin > 15%",False
+TYL,2026-10-29,2026-11-06,7,348.52,437.34,25.48,,,,never_reentered,425.26,22.02,BETWEEN_LOW_AND_HIGH,False,OTHER,"P/E vs industry (forward, max 25% above median); ROCE > 15%; ROE > 15%; Debt/Equity",False
+URI,2026-11-23,2026-12-03,8,966.1,1171.57,21.27,,,,never_reentered,1135.06,17.49,BETWEEN_LOW_AND_HIGH,False,NEAR_MISS,Debt/Equity,False
+WDC,2026-11-25,2026-12-01,4,244.77,337.71,37.97,,,,never_reentered,298.83,22.09,BETWEEN_LOW_AND_HIGH,True,QUALIFIED,,False
