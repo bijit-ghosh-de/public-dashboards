@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-07T01:34:27Z",
+  "generated_utc": "2026-12-08T06:27:18Z",
   "overall": "FAIL",
   "dashboards": {
-    "v20-dashboard": "FAIL",
+    "v20-dashboard": "OK",
     "fundamental-screener": "OK",
     "deep-discount-breakout": "OK",
     "trend-template": "OK",
