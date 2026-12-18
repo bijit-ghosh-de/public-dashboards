@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-17 18:02",
- "bar_date_latest": "2026-12-16",
+ "generated_at_utc": "2026-12-18 17:51",
+ "bar_date_latest": "2026-12-17",
  "candidate_count": 0,
  "by_setup": {
   "A": 0,
@@ -21,13 +21,14 @@
   }
  },
  "hidden_by_gate": {
-  "B": 17
+  "B": 47,
+  "A": 1
  },
  "scan": {
   "stale": 0,
-  "no_data": 3,
+  "no_data": 4,
   "scanned": 503,
-  "last_bar": "2026-12-16"
+  "last_bar": "2026-12-17"
  },
  "rows": [],
  "note": "A screen, not a recommendation. Levels are from the signal-day close; recompute from your fill."
